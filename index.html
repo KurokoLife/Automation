@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>n8n Personal Sync – Google Tasks and Notion Sync</title>
+  <meta name="description" content="n8n Personal Sync keeps Google Tasks and a Notion task database in sync using an n8n workflow.">
+  <style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;line-height:1.6;color:#222}h1{margin-bottom:4px}footer{margin-top:40px;font-size:14px;color:#555}</style>
+</head>
+<body>
+  <h1>n8n Personal Sync</h1>
+  <p><strong>Two-way sync between Google Tasks and Notion.</strong></p>
+
+  <h2>What this app does</h2>
+  <p>n8n Personal Sync is an automation built with n8n. It keeps tasks in Google Tasks and tasks in a Notion database in sync, so a task added or changed in one app appears in the other.</p>
+  <ul>
+    <li>Reads Google Tasks task lists and tasks (title, due date, completed status).</li>
+    <li>Creates and updates the matching tasks in a Notion database.</li>
+    <li>Creates and updates Google Tasks for tasks added in Notion.</li>
+    <li>Runs on a schedule on the owner's own computer.</li>
+  </ul>
+
+  <h2>Why it needs access to Google Tasks</h2>
+  <p>The app uses the Google Tasks API with the scope <code>https://www.googleapis.com/auth/tasks</code> to read, create and update tasks, which is required to keep the two apps in sync. It does not access any other Google data.</p>
+
+  <h2>Acceptable use</h2>
+  <p>n8n Personal Sync only reads and writes task text (titles, due dates and completion status). It does not generate, edit or process images, and it does not use Google APIs or Google user data for any AI-generated content, including non-consensual intimate imagery. It complies with the Google APIs Terms of Service.</p>
+
+  <h2>Who can use it</h2>
+  <p>This is a personal productivity tool used by its owner to manage their own tasks. It is not sold or offered as a service. No account or sign-up is needed to read this page.</p>
+
+  <p><a href="privacy.html">Privacy Policy</a></p>
+
+  <footer>Contact: <a href="mailto:kanawata@gmail.com">kanawata@gmail.com</a></footer>
+</body>
+</html>
